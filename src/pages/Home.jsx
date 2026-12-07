@@ -9,9 +9,7 @@ const Home = () => {
   const [modal, setModal] = useState(false);
   return (
     <ModalContext.Provider value={{ modal, setModal }}>
-      <div
-        className={`${theme === "dark" ? "bg-cDark" : "bg-white"} dark__mode`}
-      >
+      <div className="dark__mode" data-theme={theme}>
         <Nav />
         <div className='max-w-7xl mx-auto px-4'>
           <Hero />

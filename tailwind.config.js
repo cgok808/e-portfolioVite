@@ -8,7 +8,7 @@ export default {
       },
       colors: {
         cOrange: "#e4991d",
-        cDark: "#242424",
+        cDark: "#000",
         cLight: "#f5f5f5",
       },
     },
